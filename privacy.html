@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — NeuroVitals</title>
+<meta name="description" content="How NeuroVitals collects, uses, and protects your personal and health data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="./">NeuroVitals</a>
+  <nav>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="support.html">Support</a>
+  </nav>
+</header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>Effective date:</strong> June 1, 2026 · <strong>Last updated:</strong> June 1, 2026</p>
+
+<p class="lede">NeuroVitals exists to give you a private, intelligent view of your own brain and body. That mission only works if your data is genuinely yours. This policy explains exactly what we collect, why we collect it, who can see it, and the controls you hold.</p>
+
+<div class="toc">
+<h3>Contents</h3>
+<ol>
+<li><a href="#who">Who we are</a></li>
+<li><a href="#what">Information we collect</a></li>
+<li><a href="#why">How we use information</a></li>
+<li><a href="#atsign">The atSign vault (your data, encrypted)</a></li>
+<li><a href="#share">Who we share data with</a></li>
+<li><a href="#health">Health data and HealthKit</a></li>
+<li><a href="#retention">Data retention</a></li>
+<li><a href="#rights">Your rights and controls</a></li>
+<li><a href="#security">Security</a></li>
+<li><a href="#children">Children</a></li>
+<li><a href="#intl">International users</a></li>
+<li><a href="#changes">Changes to this policy</a></li>
+<li><a href="#contact">Contact us</a></li>
+</ol>
+</div>
+
+<h2 id="who">1. Who we are</h2>
+<p>NeuroVitals is operated by NeuroVitals, Inc. ("NeuroVitals," "we," "our," "us"). The mobile application, related services, and this website are collectively the "Service."</p>
+<p>For privacy questions, write to <a href="mailto:privacy@neurovitalsai.com">privacy@neurovitalsai.com</a>.</p>
+
+<h2 id="what">2. Information we collect</h2>
+
+<h3>2.1 Information you provide</h3>
+<ul>
+<li><strong>Account information</strong> — email address, password (stored only as a one-way hash by our authentication provider), and your chosen atSign identifier.</li>
+<li><strong>Profile and intake</strong> — voluntarily provided data such as goals, demographics, lifestyle responses, and the contents of your Blueprint intake.</li>
+<li><strong>Lab biomarkers</strong> — when you import lab results, the values, units, and reference ranges you upload.</li>
+<li><strong>Communications</strong> — support emails, in-app feedback, and survey responses.</li>
+</ul>
+
+<h3>3.2 Information generated from connected devices and apps</h3>
+<ul>
+<li><strong>Apple HealthKit</strong> — only the specific data types you authorize. Read-only. We never write data to HealthKit unless you explicitly enable a writeback feature.</li>
+<li><strong>Oura, and other supported wearables</strong> — sleep stages, heart rate variability, resting heart rate, activity, recovery, and similar biometric signals you connect.</li>
+</ul>
+
+<h3>3.3 Information collected automatically</h3>
+<ul>
+<li><strong>Device and diagnostic data</strong> — model, OS version, app version, locale, anonymous crash reports, and performance metrics.</li>
+<li><strong>Usage data</strong> — features opened, actions taken inside the app, and timing. Tied to a pseudonymous user identifier, not to your name or email in our analytics store.</li>
+<li><strong>Purchase data</strong> — subscription status, transaction identifiers, and renewal events received from Apple via RevenueCat. We do not receive your full payment card number.</li>
+</ul>
+
+<div class="callout"><strong>What we do not collect:</strong> we do not collect your phone number, contacts, microphone audio, camera photos, precise location, IDFA (Apple advertising identifier), or browsing activity on other apps and websites.</div>
+
+<h2 id="why">3. How we use information</h2>
+<ul>
+<li><strong>Provide the Service</strong> — generate your Blueprint, run the behavior intelligence engine, render signals, and personalize recommendations.</li>
+<li><strong>Authenticate you</strong> — sign you in and protect your account.</li>
+<li><strong>Process subscriptions</strong> — verify and maintain your Pioneer Annual access via Apple and RevenueCat.</li>
+<li><strong>Improve the product</strong> — fix bugs, understand which features help, and prioritize what to build next. Aggregated and anonymized wherever possible.</li>
+<li><strong>Communicate</strong> — send transactional emails (receipts, security alerts, account changes). Marketing emails are only sent with your explicit opt-in and you can unsubscribe anytime.</li>
+<li><strong>Comply with the law</strong> — respond to lawful requests, enforce our Terms, and prevent abuse.</li>
+</ul>
+<p>We do <strong>not</strong> sell your personal information. We do not share it with advertisers. We do not use it to train third-party machine-learning models.</p>
+
+<h2 id="atsign">4. The atSign vault — your data, encrypted</h2>
+<p>NeuroVitals uses the <a href="https://atsign.com" target="_blank" rel="noopener">atSign</a> protocol to give you a personal, end-to-end encrypted data vault keyed to your atSign (for example, <code>@yourname</code>). Most of your sensitive data — including Blueprint state, wearable signals, lab values, and personalization vectors — is stored in this vault.</p>
+<ul>
+<li>Vault contents are encrypted on your device before transmission.</li>
+<li>The atSign network routes encrypted packets but cannot decrypt them.</li>
+<li>NeuroVitals' servers cannot read vault contents.</li>
+<li>If you lose the atSign keys held on your device and have not backed them up, the data they protect is unrecoverable — by design.</li>
+</ul>
+<p>This architecture is the privacy backbone of the Service. We chose it specifically so that no single party — including us — has a clear-text copy of your most personal data.</p>
+
+<h2 id="share">5. Who we share data with</h2>
+<p>We share information with a narrow set of vendors who help us operate the Service. Each is bound by contract to handle data only on our instructions and to maintain industry-standard safeguards.</p>
+<ul>
+<li><strong>Google Firebase (Authentication, Firestore, Cloud Functions, Crashlytics)</strong> — account auth, non-vault application data, crash diagnostics. Hosted in the United States.</li>
+<li><strong>RevenueCat</strong> — subscription state and entitlement management. Receives a pseudonymous user identifier and Apple transaction events.</li>
+<li><strong>Apple</strong> — payments, App Store entitlements, and HealthKit (HealthKit data never leaves your device for our servers unless you explicitly opt in to a feature that requires it).</li>
+<li><strong>Oura and other wearable providers</strong> — when you authorize a connection, those providers send us the signals you approved. Their own privacy policies govern data they hold.</li>
+<li><strong>atSign network operators</strong> — route encrypted packets. They cannot decrypt them.</li>
+<li><strong>Email and customer-support tooling</strong> — for transactional and support messages.</li>
+</ul>
+<p>We may also disclose information if we believe in good faith it is required by law, necessary to enforce our Terms, or required to protect the safety of any person.</p>
+<p>If NeuroVitals is involved in a merger, acquisition, or asset sale, we will notify you before personal information is transferred and you will retain the rights described in this policy.</p>
+
+<h2 id="health">6. Health data and HealthKit</h2>
+<p>NeuroVitals is a wellness and self-quantification tool, not a medical device. We do not provide medical advice, diagnosis, or treatment. Always consult a qualified clinician for medical decisions.</p>
+<ul>
+<li>HealthKit data you authorize is read on-device. We process it locally first and store derived insights in your atSign vault.</li>
+<li>We do not use HealthKit data for advertising or share it with third parties for advertising or data-broker purposes — both are prohibited by Apple's HealthKit terms and by our policy.</li>
+<li>You can revoke HealthKit permissions at any time in iOS Settings → Privacy &amp; Security → Health → NeuroVitals.</li>
+</ul>
+
+<h2 id="retention">7. Data retention</h2>
+<ul>
+<li><strong>Account data</strong> — retained while your account is active. If you delete your account, we delete or anonymize within 30 days, except where law requires longer retention (for example, financial records).</li>
+<li><strong>Vault contents</strong> — controlled by you. Deleting them on-device removes them from the atSign network's reach for delivery.</li>
+<li><strong>Diagnostics and logs</strong> — retained for up to 90 days for debugging, then aggregated or deleted.</li>
+<li><strong>Subscription records</strong> — retained for the period required by tax and accounting laws (typically 7 years).</li>
+</ul>
+
+<h2 id="rights">8. Your rights and controls</h2>
+<p>Depending on where you live, you may have the right to:</p>
+<ul>
+<li>Access the personal information we hold about you.</li>
+<li>Correct inaccurate data.</li>
+<li>Delete your account and associated data.</li>
+<li>Object to or restrict certain processing.</li>
+<li>Receive a portable copy of your data.</li>
+<li>Withdraw consent at any time where consent is the legal basis.</li>
+<li>Lodge a complaint with a supervisory authority.</li>
+</ul>
+<p>California residents have additional rights under the CCPA/CPRA. EEA, UK, and Swiss residents have rights under GDPR and equivalents. To exercise any of these, email <a href="mailto:privacy@neurovitalsai.com">privacy@neurovitalsai.com</a>. We respond within 30 days. We will never charge you for a routine rights request or retaliate for exercising your rights.</p>
+<p><strong>Account deletion:</strong> in the app, go to Settings → Account → Delete Account. Or email <a href="mailto:privacy@neurovitalsai.com">privacy@neurovitalsai.com</a> from the address on your account.</p>
+
+<h2 id="security">9. Security</h2>
+<p>We implement administrative, technical, and physical safeguards including TLS in transit, encrypted storage at rest, principle-of-least-privilege access controls, secret management via Google Cloud Secret Manager, and routine review of dependencies. The atSign vault provides end-to-end encryption for the most sensitive data. No system is perfectly secure; if you believe your account has been compromised, contact <a href="mailto:security@neurovitalsai.com">security@neurovitalsai.com</a> immediately.</p>
+
+<h2 id="children">10. Children</h2>
+<p>NeuroVitals is not intended for, marketed to, or designed for children under 17. We do not knowingly collect personal information from children under 17. If you believe a child has provided us information, contact us and we will delete it.</p>
+
+<h2 id="intl">11. International users</h2>
+<p>NeuroVitals is operated from the United States. If you use the Service from outside the U.S., your information will be transferred to and processed in the U.S. and other jurisdictions where our vendors operate. Where required, we rely on Standard Contractual Clauses or equivalent legal mechanisms for cross-border transfers.</p>
+
+<h2 id="changes">12. Changes to this policy</h2>
+<p>We may update this policy from time to time. When we make material changes, we will update the "Last updated" date and notify you in-app or by email before the change takes effect. Continued use of the Service after the effective date constitutes acceptance.</p>
+
+<h2 id="contact">13. Contact us</h2>
+<p>Questions, requests, or concerns:</p>
+<ul>
+<li><strong>Email:</strong> <a href="mailto:privacy@neurovitalsai.com">privacy@neurovitalsai.com</a></li>
+<li><strong>Support:</strong> <a href="mailto:support@neurovitalsai.com">support@neurovitalsai.com</a></li>
+<li><strong>Security disclosures:</strong> <a href="mailto:security@neurovitalsai.com">security@neurovitalsai.com</a></li>
+<li><strong>Mail:</strong> NeuroVitals, Inc., Lakewood, Ohio, United States</li>
+</ul>
+
+<hr>
+<p class="meta">This policy is a contract between you and NeuroVitals, Inc. It supersedes any earlier privacy statements. If any provision is held unenforceable, the remainder stays in effect.</p>
+</main>
+<footer class="site-footer">
+  <p>© <span id="y"></span> NeuroVitals, Inc. · <a href="mailto:support@neurovitalsai.com">support@neurovitalsai.com</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
